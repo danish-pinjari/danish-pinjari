@@ -1,16 +1,59 @@
-## Hi there 👋
+# Hi 👋, I'm Danish Pinjari
 
-<!--
-**danish-pinjari/danish-pinjari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 IMCA Student  
+💻 Passionate about Programming, AI/ML, and IoT Projects  
+🌱 Currently learning Python, Data Structures, and Machine Learning  
+🚀 Working on AQUASAKSHAM - Smart Community Health Monitoring & Early Warning System
 
-Here are some ideas to get you started:
+## 👨‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Studying Integrated MCA
+- 💡 Interested in Artificial Intelligence, Machine Learning, and Embedded Systems
+- 🔭 Building IoT projects using Arduino, ESP32, LoRa, and Sensors
+- 🌱 Learning Python, C++, SQL, and Data Analytics
+- 📍 Maharashtra, India
+
+## 🛠️ Skills
+
+### Programming Languages
+- Python
+- C
+- C++
+- Java
+- SQL
+
+### Technologies & Tools
+- Arduino
+- ESP32
+- LoRa
+- Git & GitHub
+- MySQL
+- VS Code
+- NetBeans
+
+## 🚀 Featured Project
+
+### AQUASAKSHAM
+Smart Community Health Monitoring & Early Warning System
+
+**Features:**
+- Water Quality Monitoring
+- pH & TDS Analysis
+- LoRa Communication
+- AI-Based Risk Prediction
+- Community Health Alerts
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact)
+
+## 📫 Connect With Me
+
+- GitHub: https://github.com/YOUR_USERNAME
+- LinkedIn: Add Your LinkedIn Profile
+
+---
+
+⭐ "Keep Learning, Keep Building, Keep Growing!"
